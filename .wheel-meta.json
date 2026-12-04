@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1078,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-117",
+  "project": "kitchen-renovations-western-sydney-red-flags-efcae8b8f5684e28e7",
+  "parent_t1_ref": "westernsydneykitchenrenovation-158",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney red flags",
+  "intended_url": "https://sitesau.github.io/westernsydneykitchenrenovation-117/",
+  "tier": "T2",
+  "writeback_nonce": "0e1a3cb27844ad9e",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-what-to-expect-9d84f83e61903/",
+      "anchor": "this kitchen renovations western sydney what to expect guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
